@@ -1,0 +1,23 @@
+{
+  "name": "Vikasfit",
+  "short_name": "Vikasfit",
+  "description": "Mobile-first fitness, Indian diet, macro tracking, and weekly body transformation tracker.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0E11",
+  "theme_color": "#0B0E11",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
